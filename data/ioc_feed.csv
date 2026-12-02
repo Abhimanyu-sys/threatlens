@@ -1,0 +1,4 @@
+indicator,type,source,confidence,description
+203.0.113.50,ip,ExampleThreatFeed,90,Known SSH brute-force botnet node
+198.51.100.200,ip,ExampleThreatFeed,70,Malware C2 server
+203.0.113.200,ip,ExampleThreatFeed,85,Log4Shell callback host

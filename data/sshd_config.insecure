@@ -1,0 +1,8 @@
+# Deliberately weak sample for the audit demo
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+MaxAuthTries 10
+X11Forwarding yes
+LogLevel QUIET
